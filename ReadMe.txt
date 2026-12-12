@@ -1,4 +1,16 @@
-Pre-Patched download: https://www.mediafire.com/file/yo8eho007eu9m0b/SRW_UX_EN_V1.0.5.zip/
+Pre-Patched files download: https://www.mediafire.com/file/yo8eho007eu9m0b/SRW_UX_EN_V1.0.5.zip/
+(Use this if you don't want to mess with the xdelta if you want, installation is just drag and drop)
+
+```
+0004000000078A00/
+  code.bin
+  romfs/
+    arcTacPrmDat.bin
+    arcCmnPrmDat.bin
+    arcBtlPrmDat.bin
+    arcBtlMsgDat.bin
+```
+
 Note on the squad name screen: When the squad naming screen appears, please press “Default” (this sets it to “Ultimate Cross” / “UX”) or type a name of your choice before pressing “OK”. In some cases the screen may first show the original Japanese name, and I haven’t tested what effects keeping that name could have.
 
 Acknowledgements
