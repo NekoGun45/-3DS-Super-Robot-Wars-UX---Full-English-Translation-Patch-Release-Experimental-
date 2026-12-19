@@ -1,4 +1,4 @@
-Pre-Patched files download: https://www.mediafire.com/file/t5t61umi947t3y3/SRW_UX_EN_V1.0.6.zip/
+Pre-Patched files download: https://www.mediafire.com/file/1octp0ym16n7oes/SRW_UX_EN_V1.1.0.zip/
 (Use this if you don't want to mess with the xdelta if you want, installation is just drag and drop)
 
 ```
